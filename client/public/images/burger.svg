@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Smash burger</title>
+  <desc id="desc">A layered burger illustration with cheese, lettuce, and patties.</desc>
+  <rect width="900" height="560" fill="#eab15d"/>
+  <ellipse cx="450" cy="205" rx="235" ry="100" fill="#d48635"/>
+  <path fill="#f0ba65" d="M220 221c16-87 105-149 230-149s215 62 230 149H220Z"/>
+  <g fill="#fff3bc">
+    <circle cx="365" cy="121" r="8"/>
+    <circle cx="438" cy="100" r="7"/>
+    <circle cx="512" cy="130" r="8"/>
+    <circle cx="575" cy="164" r="7"/>
+  </g>
+  <path fill="#2f7d4e" d="M210 260c58-42 111 22 166-11 55-34 92 31 151 3 56-27 92 23 164 2v54H210v-48Z"/>
+  <path fill="#f5ce4b" d="M240 302h420l-86 76-94-55-91 64-72-67-77 44v-62Z"/>
+  <rect x="218" y="342" width="464" height="72" rx="34" fill="#5a2b22"/>
+  <ellipse cx="450" cy="430" rx="238" ry="62" fill="#c77832"/>
+</svg>

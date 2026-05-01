@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Spicy ramen</title>
+  <desc id="desc">A ramen bowl with noodles, egg, mushrooms, and steam.</desc>
+  <rect width="900" height="560" fill="#f0b36c"/>
+  <g fill="none" stroke="#8d3f21" stroke-linecap="round" stroke-width="18">
+    <path d="M354 112c-34 42 36 62 2 106"/>
+    <path d="M446 96c-34 42 36 62 2 106"/>
+    <path d="M535 114c-34 42 36 62 2 106"/>
+  </g>
+  <path fill="#f8eee5" d="M222 255h456c-7 137-98 221-228 221s-221-84-228-221Z"/>
+  <path fill="#cf4e2e" d="M258 278c39-36 102-58 191-58 92 0 154 22 193 58-39 37-101 59-193 59-89 0-152-22-191-59Z"/>
+  <g fill="none" stroke="#f5c357" stroke-linecap="round" stroke-width="12">
+    <path d="M318 279c64-27 160-27 264 0"/>
+    <path d="M309 307c83-26 187-26 281 1"/>
+    <path d="M342 335c67-18 142-17 216 0"/>
+  </g>
+  <circle cx="555" cy="255" r="45" fill="#fff4d1"/>
+  <circle cx="569" cy="263" r="19" fill="#e89b32"/>
+  <ellipse cx="356" cy="256" rx="38" ry="22" fill="#603721"/>
+</svg>

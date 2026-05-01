@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Chocolate brownie</title>
+  <desc id="desc">A chocolate brownie with caramel drizzle and chocolate chunks.</desc>
+  <rect width="900" height="560" fill="#c28d6a"/>
+  <path fill="#4d261f" d="M272 198h356l58 198c-76 47-158 70-246 70-78 0-150-23-216-69l48-199Z"/>
+  <path fill="#6f3529" d="M272 198c88-48 207-61 356 0-76 52-198 67-356 0Z"/>
+  <g fill="#2d1715">
+    <rect x="352" y="244" width="58" height="46" rx="10" transform="rotate(-18 381 267)"/>
+    <rect x="494" y="230" width="64" height="48" rx="10" transform="rotate(14 526 254)"/>
+    <rect x="443" y="336" width="66" height="48" rx="10" transform="rotate(-6 476 360)"/>
+  </g>
+  <path fill="none" stroke="#df9c38" stroke-linecap="round" stroke-width="18" d="M310 313c74-57 142 44 218-12 37-27 72-26 107 7"/>
+  <path fill="none" stroke="#f2cb7b" stroke-linecap="round" stroke-width="10" d="M342 352c73-39 134 27 205-11"/>
+</svg>

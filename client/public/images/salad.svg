@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Chicken caesar salad</title>
+  <desc id="desc">A fresh salad bowl with greens, grilled chicken, croutons, and dressing.</desc>
+  <rect width="900" height="560" fill="#b9d28b"/>
+  <ellipse cx="450" cy="326" rx="250" ry="154" fill="#fff8df"/>
+  <ellipse cx="450" cy="306" rx="218" ry="118" fill="#d8e9a5"/>
+  <g fill="#4c994c">
+    <ellipse cx="326" cy="290" rx="76" ry="32" transform="rotate(-28 326 290)"/>
+    <ellipse cx="455" cy="252" rx="88" ry="34" transform="rotate(8 455 252)"/>
+    <ellipse cx="566" cy="313" rx="82" ry="34" transform="rotate(26 566 313)"/>
+  </g>
+  <g fill="#d59751">
+    <rect x="338" y="337" width="78" height="28" rx="10" transform="rotate(15 377 351)"/>
+    <rect x="434" y="321" width="92" height="30" rx="10" transform="rotate(-13 480 336)"/>
+    <rect x="508" y="260" width="80" height="28" rx="10" transform="rotate(24 548 274)"/>
+  </g>
+  <g fill="#f5df95">
+    <rect x="301" y="236" width="34" height="34" rx="8"/>
+    <rect x="598" y="350" width="34" height="34" rx="8"/>
+    <rect x="430" y="377" width="32" height="32" rx="8"/>
+  </g>
+  <path fill="none" stroke="#fff5d1" stroke-linecap="round" stroke-width="14" d="M343 316c62-36 137-44 225-23"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Paneer rice bowl</title>
+  <desc id="desc">A rice bowl with paneer cubes, greens, vegetables, and chutney.</desc>
+  <rect width="900" height="560" fill="#e5be7a"/>
+  <ellipse cx="450" cy="318" rx="256" ry="178" fill="#fff6dc"/>
+  <ellipse cx="450" cy="306" rx="218" ry="128" fill="#f6ead0"/>
+  <g fill="#f2c95d">
+    <rect x="302" y="218" width="82" height="68" rx="14" transform="rotate(-13 343 252)"/>
+    <rect x="441" y="198" width="88" height="72" rx="14" transform="rotate(16 485 234)"/>
+    <rect x="525" y="292" width="82" height="66" rx="14" transform="rotate(-9 566 325)"/>
+  </g>
+  <g fill="#4e8f55">
+    <ellipse cx="350" cy="334" rx="74" ry="28" transform="rotate(-24 350 334)"/>
+    <ellipse cx="500" cy="351" rx="86" ry="30" transform="rotate(17 500 351)"/>
+  </g>
+  <circle cx="401" cy="286" r="34" fill="#d9482f"/>
+  <circle cx="574" cy="248" r="28" fill="#d9482f"/>
+  <path fill="#2d7046" d="M288 382c70-33 246-40 329 2-28 43-84 69-169 69-80 0-133-25-160-71Z"/>
+</svg>
